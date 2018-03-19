@@ -1,8 +1,14 @@
 html,
-body,
-p {
+body {
 	font-family: $font-family-light;
-	font-size: rem(14);
+	font-size: rem(16);
 	line-height: rem(24);
 	color: $color_shark;
+}
+
+p {
+	font-family: $font-family-light;
+	color: $color_shark;
+	font-size: rem(16);
+	line-height: rem(32);
 }
