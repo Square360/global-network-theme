@@ -1,0 +1,18 @@
+{
+  "name": "global-network-theme",
+  "version": "1.0.0",
+  "description": "Theme files including; color and fonts",
+  "main": "scss/global-network-theme.scss",
+  "author": "Square360, Inc.",
+  "contributors": [{
+    "name": "Jay Volk",
+    "email": "jay.volk@square360.com"
+  },{
+    "name": "Steven Keiser",
+    "email": "steven.keiser@square360.com"
+  }],
+  "license": "MIT",
+  "dependencies": {
+    "s360-fundamental-toolkit": "git+ssh://git@bitbucket.org/sq360_sysadmin/s360-fundamental-toolkit.git"
+  }
+}
